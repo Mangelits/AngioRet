@@ -1,0 +1,19 @@
+# Dependencias de src/ y de los notebooks (ejecutados en Kaggle, GPU T4, Python 3.11).
+numpy
+pandas
+scipy
+opencv-python
+scikit-image
+scikit-learn
+matplotlib
+pillow
+tqdm
+joblib
+torch
+torchvision
+albumentations
+segmentation-models-pytorch
+skan
+# Opcional: copias de seguridad de checkpoints en Google Drive (src/drive_backup.py)
+# google-api-python-client
+# google-auth

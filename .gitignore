@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Pesos de los modelos (se publican aparte, no en Git)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Datos e intermedios pesados
+data/
+*.npy
+*.npz
+*.zip
+
+# Póster web
+poster_web/node_modules/
+poster_web/dist/
+
+# LaTeX (ficheros auxiliares de compilación)
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Sistema y secretos
+Thumbs.db
+.DS_Store
+desktop.ini
+.env
+.env.*
+kaggle.json
